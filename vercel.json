@@ -1,13 +1,9 @@
-
 {
   "version": 2,
   "buildCommand": "npm run build",
   "installCommand": "npm install",
-  "outputDirectory": "frontend/dist/e-commerce",
+  "outputDirectory": "frontend/dist/e-commerce/browser",
   "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": "/index.html"
-    }
+    { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
